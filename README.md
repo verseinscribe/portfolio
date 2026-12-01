@@ -1,31 +1,27 @@
-# Jayvansh Singh Kushwah — Portfolio
+# Jayvansh Singh Kushwah — Midnight Eclipse Portfolio
 
-A multi-page, responsive personal portfolio built with plain HTML, CSS, and vanilla JavaScript. The visual direction uses a dark editorial layout, acid-lime accents, subtle motion, and responsive navigation.
+A responsive multi-page portfolio built with plain HTML, CSS, and vanilla JavaScript. No build step or package installation is required.
+
+## Design
+- Midnight Eclipse palette: deep navy `#00203F`, mint/cyan `#ADEFD1`
+- Interactive WebGL eclipse artwork with graceful CSS fallback
+- Scroll progress, reveal transitions, motion-reduced accessibility support
+- Responsive navigation and layouts
+- SEO descriptions and social preview metadata
 
 ## Pages
+- `index.html` — introduction, philosophy, skills preview, calisthenics interest
+- `about.html` — about, learning mindset, personal principles
+- `skills.html` — web, programming, backend, and robotics skills
+- `contact.html` — email and GitHub contact options
 
-- `index.html` — Home and introduction
-- `about.html` — About, values, and learning mindset
-- `skills.html` — Web, programming, backend, and robotics skill areas
-- `contact.html` — Email and GitHub contact options
-- `styles.css` — Shared design system and responsive styles
-- `script.js` — Navigation, scroll progress, reveal effects, and copy-email interaction
+The portfolio intentionally focuses on the creator's thinking, learning, and skills rather than publishing a personal-project showcase. Testimonials, client outcomes, and credentials are not fabricated.
 
-The portfolio intentionally does not display a projects showcase.
+## Preview
+Open `index.html` in a modern browser. Google Fonts are optional; the layout and WebGL illustration have local fallbacks.
 
-## Preview locally
-
-Download or clone the repository and open `index.html` in a browser. There is no build step or package installation. Google Fonts are loaded online; the rest of the site is static.
-
-## Publish with GitHub Pages
-
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose the `main` branch and `/(root)`, then save.
-4. Open the Pages URL shown in the settings once the deployment finishes.
+## GitHub Pages
+In repository Settings → Pages, select Deploy from a branch, choose `main` and `/(root)`, then save.
 
 ## Before publishing
-
-- Verify the contact email and profile links.
-- Check the site on both a phone and a desktop browser.
-- Keep skill descriptions accurate as your experience grows.
+Verify contact details and social links, then test the pages on mobile and desktop.
