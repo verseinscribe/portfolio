@@ -320,3 +320,11 @@ button{font:inherit}
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* More prominent identity line in the homepage introduction */
+.hero-roles{display:flex;align-items:center;gap:11px;flex-wrap:wrap;color:var(--mint);font:10px var(--mono);letter-spacing:.1em}
+.hero-roles .eyebrow-pulse{flex:0 0 7px}
+.hero-roles .role-student{color:#a6bcc1}
+.hero-roles i{font-style:normal;color:#67868d}
+.hero-roles strong{font:600 13px var(--sans);letter-spacing:.08em;color:var(--mint)}
+@media(max-width:720px){.hero-roles{gap:8px;font-size:9px}.hero-roles strong{font-size:12px}}
